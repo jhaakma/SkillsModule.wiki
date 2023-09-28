@@ -7,9 +7,6 @@ local SkillsModule = include("SkillsModule")
 if not SkillsModule then return end
 ```
 
-Once you have registered a skill
-
-
 ### Table of Contents
 - [Register a Skill](#skillsmoduleregisterskill)
 - [Get a Skill by its ID](#skillsmodulegetskill)
