@@ -1,15 +1,5 @@
 This page documents the Skills Module `Skill` object.
 
-### Table of Contents
-- [Properties](#properties)
-- [Methods](#methods)
-    - [exercise](#skillexercise)
-    - [levelUp](#skilllevelup)
-    - [isActive](#skillisactive)
-    - [setActive](#skillsetactive)
-    
----
-
 ### Properties
 - **id** *(string)* The unique ID of the skill
 - **name** *(string)* The name of the skill
