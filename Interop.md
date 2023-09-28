@@ -32,6 +32,8 @@ Register a new skill.
 - **maxLevel** *(number)* `Default: 100` The maximum value of the skill. Set to -1 for no cap
 - **icon** *(string)* `Default: "Icons/OtherSkills/default.dds"` The path to the icon of the skill
 
+#### Returns
+- *([[skill | The-Skill-Object]])* The registered skill object
 
 ##### Example:
 This example creates a new "Hunting" skill and uses it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
@@ -57,6 +59,9 @@ Returns a skill object by its ID.
 
 ##### Parameters:
 - **id** *(string)* The ID of the skill to return
+
+#### Returns
+- *([[skill | The-Skill-Object]])* The skill object of the provided ID. 
 
 ##### Example:
 This example gets the "Hunting" skill object created in the example in the [Register a Skill](#skillsmoduleregisterskill) section and uses it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
