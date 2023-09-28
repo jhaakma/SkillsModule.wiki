@@ -1,1 +1,1 @@
-Welcome to the SkillsModule wiki!
+The Skills Module allows you to easily create new skills for Morrowind. See the [[Interop]] section for registering skills and skill modifiers. [[The-Skill-Object]] section documents how to use skills you've registered.
