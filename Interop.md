@@ -1,24 +1,22 @@
-# SkillsModule Documentation
+This page documents the Skills Module Interop API. This is used to register skills and skill modifiers.
 
-This page provides a concise documentation of the various functions contained within the `SkillsModule` interop. 
+To use the Skills Module Interop API, you must first include the Skills Module in your project. You can do this by adding the following line to the top of your script:
 
-To make use of this interop, include it in your script.
-
-If skills module is required for your mod, use `require`. This will throw an error if it is not installed. 
 ```lua
 local SkillsModule = include("SkillsModule")
 if not SkillsModule then return end
 ```
 
+Once you have registered a skill
+
 
 ### Table of Contents
 - [Register a Skill](#skillsmoduleregisterskill)
+- [Get a Skill by its ID](#skillsmodulegetskill)
 - [Register a Base Modifier](#skillsmoduleregisterbasemodifier)
 - [Register a Class Modifier](#skillsmoduleregisterclassmodifier)
 - [Register a Race Modifier](#skillsmoduleregisterracemodifier)
 - [Register a Fortify or Drain Effect](#skillsmoduleregisterfortifyeffect)
-- [Log Skill IDs in Alphabetical Order](#log-skill-ids-in-alphabetical-order)
-
 ---
 
 #### `SkillsModule.registerSkill`
@@ -51,9 +49,20 @@ This example creates a new "Hunting" skill and uses it to determine whether the 
     }
 ```
 
-Once we have the skill object returned by SkillsModule.registerSkill, we can use it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
+---
+
+#### `SkillsModule.getSkill`
+
+Returns a skill object by its ID.
+
+##### Parameters
+- **id** *(string)* The ID of the skill to return
+
+##### Example
+This example gets the "Hunting" skill object created in the example in the [Register a Skill](#skillsmoduleregisterskill) section and uses it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
 
 ```lua
+    local skill = SkillsModule.getSkill("hunting")
     -- Use the skill to determine hunting success
     local didKillAnimal = math.random() < skill.current / 100
     if didKillAnimal then
@@ -95,7 +104,7 @@ This example creates a base modifier for the "Hunting" skill, which adds 10 poin
 
 ---
 
-#### SkillsModule.registerClassModifier
+#### `SkillsModule.registerClassModifier`
 
 Registers a base modifier that is automatically applied when the player is of the given class. 
 
@@ -119,7 +128,7 @@ This example creates a class modifier for the "Hunting" skill, which adds 10 poi
 
 ---
 
-#### SkillsModule.registerRaceModifier
+#### `SkillsModule.registerRaceModifier`
 
 Registers a base modifier that is automatically applied when the player is of the given race.
 
@@ -142,7 +151,7 @@ This example creates a race modifier for the "Hunting" skill, which adds 15 poin
 
 ---
 
-#### SkillsModule.registerFortifyEffect
+#### `SkillsModule.registerFortifyEffect`
 
 Registers a fortify or drain effect for a skill. This affect changes the "current" value of the skill rather than the "base" value. If the total fortify/drain amount is positive, the skill is highlighted in gold in the UI. If the total fortify/drain amount is negative, the skill is highlighted in red. 
 
@@ -171,3 +180,4 @@ This example creates a drain effect for the "Hunting" skill, which reduces their
     }
 
 ```
+
