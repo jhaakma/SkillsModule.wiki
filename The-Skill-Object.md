@@ -3,9 +3,14 @@ This page documents the Skills Module `Skill` object.
 ### Table of Contents
 - [Properties](#properties)
 - [Methods](#methods)
+    - [exercise](#skillexercise)
+    - [levelUp](#skilllevelup)
+    - [isActive](#skillisactive)
+    - [setActive](#skillsetactive)
+    
+---
 
 ### Properties
-
 - **id** *(string)* The unique ID of the skill
 - **name** *(string)* The name of the skill
 - **description** *(string)* The description of the skill
@@ -14,6 +19,8 @@ This page documents the Skills Module `Skill` object.
 - **current** *(number)* The current value of the skill, calculated by adding all fortify/drain effects to the base value
 - **maxLevel** *(number)* The maximum value of the skill. If set to -1, there is no cap
 - **icon** *(string)* The path to the icon of the skill
+
+---
 
 ### Methods
 
@@ -38,6 +45,8 @@ Progresses the skill by the given amount, triggering a level up if the skill rea
     end
 ```
 
+---
+
 #### `Skill:levelUp`
 Levels up the skill by the given amount. 
 
@@ -50,6 +59,8 @@ Levels up the skill by the given amount.
     local skill = SkillsModule.getSkill("hunting")
     skill:levelUp(2)
 ```
+
+---
 
 #### `Skill:isActive`
 Returns whether or not the skill is active.
@@ -65,6 +76,8 @@ Returns whether or not the skill is active.
         -- Do something
     end
 ```
+
+---
 
 #### `Skill:setActive`
 Sets the active state of the skill. 
