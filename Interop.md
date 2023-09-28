@@ -23,7 +23,7 @@ Once you have registered a skill
 
 Register a new skill.
 
-##### Parameters
+##### Parameters:
 - **id** *(string)* A unique ID for the skill
 - **name** *(string)* The name of the skill
 - **description** *(string)* The description of the skill
@@ -33,7 +33,7 @@ Register a new skill.
 - **icon** *(string)* `Default: "Icons/OtherSkills/default.dds"` The path to the icon of the skill
 
 
-##### Example
+##### Example:
 This example creates a new "Hunting" skill and uses it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
 ```lua    
     -- Register the skill
@@ -55,10 +55,10 @@ This example creates a new "Hunting" skill and uses it to determine whether the 
 
 Returns a skill object by its ID.
 
-##### Parameters
+##### Parameters:
 - **id** *(string)* The ID of the skill to return
 
-##### Example
+##### Example:
 This example gets the "Hunting" skill object created in the example in the [Register a Skill](#skillsmoduleregisterskill) section and uses it to determine whether the player successfully kills an animal. If they do, the skill is progressed by 10 points:
 
 ```lua
@@ -77,12 +77,12 @@ This example gets the "Hunting" skill object created in the example in the [Regi
 
 Registers a base modifier for a skill.
 
-##### Parameters
+##### Parameters:
 - **id** *(string)* A unique ID for the modifier
 - **skill** *(string)* The ID of the skill the modifier belongs to
 - **callback** *(function(): nil|number)* A callback that returns how much the skill's base level should be modified by. 
 
-##### Example
+##### Example:
 This example creates a base modifier for the "Hunting" skill, which adds 10 points to the player's base hunting skill if they are wearing a hunting cap:
 ```lua
     -- Register the modifier
@@ -108,12 +108,12 @@ This example creates a base modifier for the "Hunting" skill, which adds 10 poin
 
 Registers a base modifier that is automatically applied when the player is of the given class. 
 
-##### Parameters
+##### Parameters:
 - **skill** *(string)* The ID of the skill the modifier belongs to
 - **amount** *(number)* The amount to modify the skill by
 - **class** *(string)* The (case-insensitive) ID of the class the modifier applies to
 
-##### Example
+##### Example:
 This example creates a class modifier for the "Hunting" skill, which adds 10 points to the player's base hunting skill if they are a member of the "Hunter" class:
 
 ```lua
@@ -132,12 +132,12 @@ This example creates a class modifier for the "Hunting" skill, which adds 10 poi
 
 Registers a base modifier that is automatically applied when the player is of the given race.
 
-##### Parameters
+##### Parameters:
 - **skill** *(string)* The ID of the skill the modifier belongs to
 - **amount** *(number)* The amount to modify the skill by
 - **race** *(string)* The (case-insensitive) ID of the race the modifier applies to
 
-##### Example
+##### Example:
 This example creates a race modifier for the "Hunting" skill, which adds 15 points to the player's base hunting skill if they are a Bosmer:
 
 ```lua
@@ -155,12 +155,12 @@ This example creates a race modifier for the "Hunting" skill, which adds 15 poin
 
 Registers a fortify or drain effect for a skill. This affect changes the "current" value of the skill rather than the "base" value. If the total fortify/drain amount is positive, the skill is highlighted in gold in the UI. If the total fortify/drain amount is negative, the skill is highlighted in red. 
 
-##### Parameters
+##### Parameters:
 - **id** *(string)* A unique ID for the effect
 - **skill** *(string)* The ID of the skill the effect belongs to
 - **callback** *(function(): nil|number)* A callback that returns how much the skill's current level should be modified by.
 
-##### Example
+##### Example:
 This example creates a drain effect for the "Hunting" skill, which reduces their hunting skill by 5 points if they are under the effect of a "drainHunting" potion:
 
 ```lua
