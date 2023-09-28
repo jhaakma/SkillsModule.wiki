@@ -21,7 +21,7 @@ Progresses the skill by the given amount, triggering a level up if the skill rea
 - **progressAmount** *(number)* The amount to increase the skill by
 
 ##### Returns:
-- *(boolean)* Whether or not the skill leveled up
+- **didLevelUp** *(boolean)* Whether or not the skill leveled up
 
 ##### Example:
 
@@ -56,7 +56,7 @@ Levels up the skill by the given amount.
 Returns whether or not the skill is active.
 
 ##### Returns:
-- *(boolean)* Whether or not the skill is active
+- **skillIsActive** *(boolean)* Whether or not the skill is active
 
 ##### Example:
     
