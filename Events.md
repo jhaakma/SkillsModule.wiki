@@ -26,7 +26,7 @@ This event similar to the [skillRaised](https://mwse.github.io/MWSE/events/skill
 ### Event Data
 * **skill** [[(Skill) | The-Skill-Object]]:: The SkillsModule skill object that has gained a new level.
 * **level** (number):: *Read only*. The new level of the skill.
-* **source** (tes3.skillRaiseSource):: *Read only*. The source of the skill raise.
+* **source** ([tes3.skillRaiseSource](https://mwse.github.io/MWSE/references/skill-raise-sources/)): *Read only*. The source of the skill raise.
 * **claim** (boolean):: If set to true, any lower-priority event callbacks will be skipped. Returning false will set this to true.
 
 
