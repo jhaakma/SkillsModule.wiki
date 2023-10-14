@@ -14,8 +14,8 @@ This event similar to the [exerciseSkill](https://mwse.github.io/MWSE/events/exe
 ### Event Data
 * **skill** [[(Skill) | The-Skill-Object]]: The SkillsModule skill object that is gaining experience.
 * **progress** (number): The amount of experience that skill is gaining. Note that for skills using the v2 Skills Module API, experience is not on a scale of 1 to 100 and instead uses the vanilla scaling. This value is modifiable.
-* **claim** (boolean): If set to true, any lower-priority event callbacks will be skipped. Returning false will set this to true.
-* **block** (boolean): If set to true, the skill will not be progressed. Returning false will set this to true.
+* **claim** (boolean): If set to true, any lower-priority event callbacks will be skipped. Returning any non-nil value from the event callback will set this to true.
+* **block** (boolean): If set to true, the skill will not be progressed. Returning any non-nil value from the event callback will set this to true.
 
 
 ## `SkillsModule:skillRaised`
@@ -27,7 +27,7 @@ This event similar to the [skillRaised](https://mwse.github.io/MWSE/events/skill
 * **skill** [[(Skill) | The-Skill-Object]]:: The SkillsModule skill object that has gained a new level.
 * **level** (number):: *Read only*. The new level of the skill.
 * **source** ([tes3.skillRaiseSource](https://mwse.github.io/MWSE/references/skill-raise-sources/)): *Read only*. The source of the skill raise.
-* **claim** (boolean):: If set to true, any lower-priority event callbacks will be skipped. Returning false will set this to true.
+* **claim** (boolean):: If set to true, any lower-priority event callbacks will be skipped. Returning any non-nil value from the event callback will set this to true.
 
 
 ## `SkillsModule.skillActiveChanged`
