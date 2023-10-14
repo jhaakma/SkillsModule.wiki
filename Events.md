@@ -8,6 +8,8 @@ end, { filter = "hunting" })
 
 ## `SkillsModule.exerciseSkill`
 This event is invoked whenever the player gains experience in a SkillsModule skill. The event can be blocked to prevent progress. Additionally, the progress gained can be changed.
+
+This event similar to the [exerciseSkill](https://mwse.github.io/MWSE/events/exerciseSkill/) event for vanilla skills. The main difference is the `skill` value is the skill object instead of the skill ID.
 ### Event Data
 **skill** (SkillsModule.Skill): The SkillsModule skill object that is gaining experience.
 **progress** (number): The amount of experience that skill is gaining. Note that for skills using the v2 Skills Module API, experience is not on a scale of 1 to 100 and instead uses the vanilla scaling. This value is modifiable.
@@ -16,6 +18,8 @@ This event is invoked whenever the player gains experience in a SkillsModule ski
 
 ## `SkillsModule:skillRaised`
 This event is invoked whenever a SkillsModule skill levels up.
+
+This event similar to the [skillRaised](https://mwse.github.io/MWSE/events/skillRaised/) event for vanilla skills. The main difference is the `skill` value is the skill object instead of the skill ID.
 ### Event Data
 **skill** (SkillsModule.Skill):: The SkillsModule skill object that has gained a new level.
 **level** (number):: *Read only*. The new level of the skill.
