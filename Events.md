@@ -12,11 +12,11 @@ This event is invoked whenever the player gains experience in a SkillsModule ski
 This event similar to the [exerciseSkill](https://mwse.github.io/MWSE/events/exerciseSkill/) event for vanilla skills. The main difference is the `skill` value is the skill object instead of the skill ID.
 
 ### Event Data
-
-* **skill** (SkillsModule.Skill): The SkillsModule skill object that is gaining experience.
+* **skill** [[(Skill) | The-Skill-Object]]: The SkillsModule skill object that is gaining experience.
 * **progress** (number): The amount of experience that skill is gaining. Note that for skills using the v2 Skills Module API, experience is not on a scale of 1 to 100 and instead uses the vanilla scaling. This value is modifiable.
 * **claim** (boolean): If set to true, any lower-priority event callbacks will be skipped. Returning false will set this to true.
 * **block** (boolean): If set to true, the skill will not be progressed. Returning false will set this to true.
+
 
 ## `SkillsModule:skillRaised`
 This event is invoked whenever a SkillsModule skill levels up.
@@ -24,15 +24,15 @@ This event is invoked whenever a SkillsModule skill levels up.
 This event similar to the [skillRaised](https://mwse.github.io/MWSE/events/skillRaised/) event for vanilla skills. The main difference is the `skill` value is the skill object instead of the skill ID.
 
 ### Event Data
-
-* **skill** (SkillsModule.Skill):: The SkillsModule skill object that has gained a new level.
+* **skill** [[(Skill) | The-Skill-Object]]:: The SkillsModule skill object that has gained a new level.
 * **level** (number):: *Read only*. The new level of the skill.
 * **source** (tes3.skillRaiseSource):: *Read only*. The source of the skill raise.
 * **claim** (boolean):: If set to true, any lower-priority event callbacks will be skipped. Returning false will set this to true.
 
-## `SkillsModule.skillActiveChanged`
 
+## `SkillsModule.skillActiveChanged`
 This event is invoked whenever a SkillsModule skill has changed active state.
 
-* **skill** (SkillsModule.Skill): The SkillsModule skill object that has changed active state.
+### Event Data
+* **skill** [[(Skill) | The-Skill-Object]]: The SkillsModule skill object that has changed active state.
 * **isActive** (boolean): *Read only*. Whether the skill is active or not.
