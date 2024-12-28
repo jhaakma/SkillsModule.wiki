@@ -92,12 +92,12 @@ This example creates a base modifier for the "Hunting" skill, which adds 10 poin
         id = "huntingCap",
         skill = "hunting",
         callback = function()
-            local hat = tes3.getEquippedItem{ 
+            local hatStack = tes3.getEquippedItem{ 
                 actor = tes3.player, 
                 objectType = tes3.objectType.armor, 
                 slot = tes3.armorSlot.helmet 
             }
-            if hat and hat.id:lower() == "hunting cap" then
+            if hatStack and hatStack.object.id:lower() == "hunting cap" then
                 return 10
             end
         end
